@@ -24,7 +24,7 @@ LNbits is connected directly to a single Blink wallet. All sub‑accounts (walle
 - The Opago Gen1 terminal can be configured to point to one of these LNbits sub‑accounts, so customers pay via LNbits but funds end up in Blink.
 
 **Use case**  
-- ✅ Perfect for **one shop with multiple cashiers or POS devices**.  
+- ✅ Perfect for **one shop with one or multiple cashiers or POS devices**.  
 - Each cashier or device can have its own LNbits wallet, but all funds end up in the same Blink account.  
 - Simple to set up, minimal overhead, custodial backend.
 
@@ -64,7 +64,6 @@ LNbits is connected to a self‑hosted Lightning node (e.g. Alby Hub). LNbits th
 - 📧 Shop Lightning addresses are not tied to phone numbers.
 
 **Considerations**  
-- Requires hosting LNbits publicly (with a domain and HTTPS).  
 - Slightly more technical setup compared to Blink‑only integration.
 
 ---
@@ -101,7 +100,7 @@ Both want to accept Lightning payments at the counter using the **Opago Gen1 POS
 - **LNbits + Blink:**  
   - Each sub‑account gets its own Lightning address, independent of Blink’s phone number.  
   - All funds still settle into one Blink wallet.  
-  - Best for one shop with multiple cashiers or POS devices.  
+  - Best for one shop with one or multiple cashiers or POS devices.  
 
 - **LNbits + Alby Hub:**  
   - Each sub‑account gets its own Lightning address, also independent of Blink’s phone number.  
